@@ -23,6 +23,7 @@ client call was chosen), concrete losses (unsaved spreadsheet, 40 tabs),
 a trivial payoff (one emoji), and fake-choice buttons as the last beat.
 """
 
+# The emoji, tragically, is not even one anyone asked for.
 import os
 
 ENTRY = (
